@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Green Bengaluru Climate Action community platform">
+  <title>Green Bengaluru Climate Action</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top"><span class="brand-mark">✦</span><span>Green Bengaluru</span></a>
+    <nav><a href="#report">Report</a><a href="#volunteer">Volunteer</a><a href="#leaderboard">Leaderboard</a><a href="#admin">Admin</a></nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">BENGALURU · COMMUNITY CLIMATE ACTION</p><h1>Small actions,<br><em>visible change.</em></h1><p class="lede">Turn local climate concerns into shared action. Report pollution, join neighborhood initiatives, and build a greener Bengaluru together.</p><div class="hero-actions"><a class="button primary" href="#report">Report an issue</a><a class="text-link" href="#volunteer">Join as a volunteer →</a></div></div>
+      <div class="hero-art" aria-label="Illustration of a green Bengaluru neighborhood"><div class="sun"></div><div class="hill hill-one"></div><div class="hill hill-two"></div><div class="tree tree-one">♣</div><div class="tree tree-two">♣</div><div class="road"></div><div class="sign">Namma<br>ooru</div></div>
+    </section>
+
+    <section class="stats"><div><strong id="report-count">0</strong><span>community reports</span></div><div><strong id="volunteer-count">0</strong><span>volunteer applications</span></div><div><strong id="top-points">0</strong><span>top green points</span></div></section>
+
+    <section class="section split" id="report"><div><p class="eyebrow">01 / NOTICE &amp; ACT</p><h2>Report what your neighborhood needs next.</h2><p class="muted">Share enough detail for the community team to understand and review the issue.</p></div><form id="report-form" class="form-card"><label>Issue category<select name="category" required><option value="">Choose one</option><option>Air pollution</option><option>Waste dumping</option><option>Water pollution</option><option>Traffic emissions</option><option>Tree loss</option><option>Other</option></select></label><label>Location<input name="location" placeholder="Example: Indiranagar 12th Main" required></label><label>Description<textarea name="description" rows="4" placeholder="What did you observe?" required></textarea></label><label>Photo URL <span class="optional">(optional)</span><input name="image_url" type="url" placeholder="https://..."></label><button class="button primary" type="submit">Submit report</button><p class="form-message" id="report-message"></p></form></section>
+
+    <section class="section warm split" id="volunteer"><div><p class="eyebrow">02 / SHOW UP</p><h2>Your time can move a neighborhood.</h2><p class="muted">Register your interests and availability. The community team can follow up with the next local opportunity.</p></div><form id="volunteer-form" class="form-card"><label>Name<input name="name" required></label><label>Email<input name="email" type="email" required></label><label>Phone <span class="optional">(optional)</span><input name="phone"></label><label>Interests<input name="interests" placeholder="Waste, trees, mobility..." required></label><label>Availability<input name="availability" placeholder="Weekends, evenings..." required></label><button class="button dark" type="submit">Register as volunteer</button><p class="form-message" id="volunteer-message"></p></form></section>
+
+    <section class="section split" id="leaderboard"><div><p class="eyebrow">03 / MAKE IT COUNT</p><h2>Green points for actions that add up.</h2><p class="muted">Try the demo action below, then see the public leaderboard update.</p><form id="action-form" class="inline-form"><input name="name" placeholder="Your name" required><select name="action"><option>Used public transport</option><option>Joined a cleanup</option><option>Planted or cared for a tree</option><option>Reported pollution</option></select><button class="button primary" type="submit">+ Add points</button></form><p class="form-message" id="action-message"></p></div><div class="leaderboard-card"><div class="card-title"><span>Community leaderboard</span><span class="leaf">◒</span></div><ol id="leaderboard-list"><li>Loading...</li></ol></div></section>
+
+    <section class="section chatbot"><div><p class="eyebrow">ASK THE GREEN GUIDE</p><h2>Have a climate-action question?</h2></div><div class="chat-card"><div id="chat-log" class="chat-log"><p class="bot">Hi! Ask me about reporting pollution, waste, trees, volunteering, or green points.</p></div><form id="chat-form" class="chat-form"><input name="message" placeholder="Type your question..." required><button class="button primary">Ask</button></form></div></section>
+
+    <section class="section admin" id="admin"><div><p class="eyebrow">ADMIN VIEW</p><h2>Review community activity.</h2><p class="muted">This starter dashboard is intentionally simple. Protect it with real login before production use.</p></div><div class="admin-grid"><div><h3>Latest reports</h3><div id="admin-reports" class="admin-list">Loading...</div></div><div><h3>Volunteer applications</h3><div id="admin-volunteers" class="admin-list">Loading...</div></div></div></section>
+  </main>
+  <footer><span>Green Bengaluru Climate Action</span><span>Built for local action · 2026</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
